@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baterías Industriales y Respaldo | INGEPLANET</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#2E7D32',
+              dark: '#1B5E20',
+              lime: '#84CC16',
+              gray: '#111827',
+              slate: '#1F2937'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="icon" type="image/png" href="img/favicon.ico">
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans antialiased">
+
+  <!-- Navbar sólida para igualar el fondo del PNG -->
+  <header class="sticky top-0 z-40 bg-white border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-5 min-w-0">
+        <a href="index.html" class="flex items-center shrink-0">
+          <img
+            src="img/logo-ingeplanet-web.png"
+            alt="INGEPLANET"
+            class="h-9 sm:h-10 w-auto object-contain"
+          >
+        </a>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-700">
+        <a href="#catalogo" class="hover:text-brand-green transition">Soluciones</a>
+        <a href="#regeneracion" class="hover:text-brand-green transition">Desulfuración</a>
+        <a href="#estacionarias" class="hover:text-brand-green transition">Estacionarias</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="mailto:rcampos@ingeplanet-bo.com?subject=Cotizaci%C3%B3n%20Bater%C3%ADas%20Industriales%20-%20INGEPLANET"
+           class="hidden sm:inline-flex border border-gray-300 hover:border-brand-green text-gray-800 text-sm font-bold px-4 py-2.5 rounded-lg transition">
+          Correo
+        </a>
+        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20bater%C3%ADas%20industriales%20y%20respaldo."
+           target="_blank" rel="noopener noreferrer"
+           class="bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-4 py-2.5 rounded-lg transition shadow-sm">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Portada puntual de la línea -->
+  <section class="relative bg-slate-900 text-white overflow-hidden">
+    <img
+      src="https://scontent.fsrz1-1.fna.fbcdn.net/v/t39.30808-6/690638758_1352817620234675_9209601291259296415_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1320&ctp=s1080x1320&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=bShV0PWbdlMQ7kNvwEcfeRd&_nc_oc=Adoiz4X5wc22Wb2w-LmwEC0Jg3tiZw_d0d14vUetIVH5O11R09Jnkt_uKTomyP-cW28&_nc_zt=23&_nc_ht=scontent.fsrz1-1.fna&_nc_gid=5sl5hHMxnJ2dPMvCVCYwfQ&_nc_ss=7b389&oh=00_AQX1nRV5XKoMg64sllz5qSOpngOomm4Ay_m1O-dGdue2uA&oe=6B3497DA"
+      alt="Baterías industriales INGEPLANET"
+      class="w-full h-[420px] md:h-[480px] object-cover opacity-55"
+    >
+    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/65 to-transparent flex items-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-widest text-brand-lime mb-3">
+            División Energía · Bancos, Tracción y Respaldo
+          </p>
+          <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight mb-4">
+            Baterías industriales y respaldo energético
+          </h1>
+          <p class="text-gray-200 text-base sm:text-lg leading-relaxed mb-6">
+            Baterías de tracción ETERNITY, tecnologías de litio y plomo-ácido, desulfuración especializada y baterías estacionarias a pedido.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20deseo%20cotizar%20bater%C3%ADas%20de%20tracci%C3%B3n%20o%20estacionarias."
+               target="_blank" rel="noopener noreferrer"
+               class="bg-brand-green hover:bg-brand-dark text-white font-bold px-6 py-3 rounded-lg transition">
+              Cotizar por WhatsApp
+            </a>
+            <a href="mailto:rcampos@ingeplanet-bo.com?subject=Consulta%20Bater%C3%ADas%20Industriales%20-%20INGEPLANET"
+               class="bg-white/15 hover:bg-white/25 border border-white/35 text-white font-bold px-6 py-3 rounded-lg transition">
+              Consultar por correo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería principal (clic para detalle visual) -->
+  <main id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
+
+    <div>
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Portafolio Energético</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mt-1">Soluciones por aplicación</h2>
+        </div>
+        <p class="text-sm text-gray-600">Seleccione una fotografía para ampliar galería y especificaciones.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- 1. ETERNITY -->
+        <button type="button" onclick="openDetail('eternity')"
+                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
+          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
+            <img src="https://placehold.co/800x600/1b5e20/ffffff?text=Baterias+Traccion+ETERNITY"
+                 alt="Baterías de tracción ETERNITY"
+                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Tracción</span>
+              <h3 class="text-lg font-black text-gray-900 mt-1">Baterías ETERNITY</h3>
+              <p class="text-sm text-gray-600 mt-1">Montacargas, apiladores y transpaletas.</p>
+            </div>
+            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
+          </div>
+        </button>
+
+        <!-- 2. Litio y Plomo-Ácido -->
+        <button type="button" onclick="openDetail('tecnologias')"
+                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
+          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
+            <img src="https://placehold.co/800x600/1f2937/ffffff?text=Litio+Carga+Rapida+%2F+Plomo-Acido"
+                 alt="Tecnologías Litio y Plomo-Ácido"
+                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Flotas</span>
+              <h3 class="text-lg font-black text-gray-900 mt-1">Litio y Plomo-Ácido</h3>
+              <p class="text-sm text-gray-600 mt-1">Carga de oportunidad y robustez probada.</p>
+            </div>
+            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
+          </div>
+        </button>
+
+        <!-- 3. Desulfuración -->
+        <button type="button" onclick="openDetail('regeneracion')"
+                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
+          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
+            <img src="https://placehold.co/800x600/2e7d32/ffffff?text=Desulfuracion+y+Regeneracion"
+                 alt="Desulfuración y regeneración"
+                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Servicio</span>
+              <h3 class="text-lg font-black text-gray-900 mt-1">Desulfuración y Regeneración</h3>
+              <p class="text-sm text-gray-600 mt-1">Recuperación de capacidad y vida útil.</p>
+            </div>
+            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
+          </div>
+        </button>
+
+        <!-- 4. Estacionarias -->
+        <button type="button" onclick="openDetail('estacionarias')"
+                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
+          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
+            <img src="https://placehold.co/800x600/374151/ffffff?text=Baterias+Estacionarias+a+Pedido"
+                 alt="Baterías estacionarias a pedido"
+                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Respaldo</span>
+              <h3 class="text-lg font-black text-gray-900 mt-1">Baterías Estacionarias</h3>
+              <p class="text-sm text-gray-600 mt-1">UPS, sistemas solares y telecomunicaciones.</p>
+            </div>
+            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Sección Desulfuración y Mantenimiento Experto -->
+    <section id="regeneracion" class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+      <div class="lg:col-span-6 grid grid-cols-2 gap-1 bg-gray-200">
+        <img src="https://placehold.co/700x550/1b5e20/ffffff?text=Banco+de+Pruebas+y+Capacidad"
+             alt="Prueba de capacidad de baterías" class="w-full h-64 lg:h-full object-cover">
+        <img src="https://placehold.co/700x550/1f2937/ffffff?text=Instalacion+y+Diagnostico"
+             alt="Diagnóstico eléctrico" class="w-full h-64 lg:h-full object-cover">
+      </div>
+      <div class="lg:col-span-6 p-8 sm:p-10 flex flex-col justify-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Regeneración Industrial</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mt-2 mb-3">
+          Desulfuración y mantenimiento multimarca
+        </h2>
+        <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-5">
+          Servicio técnico certificado de instalación, diagnóstico, desulfuración y mantenimiento preventivo o correctivo para montacargas, automatización y respaldo crítico.
+        </p>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-semibold text-gray-800 mb-7">
+          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Recuperación de capacidad</li>
+          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Mayor vida útil y continuidad</li>
+          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Sistemas de automatización y PLCs</li>
+          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Optimización en horas pico</li>
+        </ul>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20diagn%C3%B3stico%20o%20desulfuraci%C3%B3n%20de%20bater%C3%ADas."
+             target="_blank" rel="noopener noreferrer"
+             class="bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-5 py-3 rounded-lg transition">
+            Solicitar diagnóstico por WhatsApp
+          </a>
+          <a href="mailto:rcampos@ingeplanet-bo.com?subject=Desulfuraci%C3%B3n%20y%20Mantenimiento%20de%20Bater%C3%ADas"
+             class="border border-gray-300 hover:border-brand-green text-gray-900 text-sm font-bold px-5 py-3 rounded-lg transition">
+            Escribir a rcampos@ingeplanet-bo.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Baterías Estacionarias a Pedido -->
+    <section id="estacionarias" class="bg-white rounded-2xl border border-gray-200 shadow-sm p-8 sm:p-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Suministro a Pedido</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mt-2 mb-3">
+            Baterías estacionarias para suministro continuo
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-6">
+            Diseñadas según requerimiento técnico para respaldo eléctrico, sistemas solares, UPS, telecomunicaciones y procesos industriales.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm font-bold text-gray-800">
+            <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">Respaldo confiable</div>
+            <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">Alta durabilidad</div>
+            <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">Sistemas solares y UPS</div>
+            <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">A medida por proyecto</div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+          <img src="https://placehold.co/600x600/111827/ffffff?text=Banco+UPS+y+Telecom"
+               alt="Banco UPS y telecomunicaciones" class="w-full h-48 object-cover rounded-xl border border-gray-200">
+          <img src="https://placehold.co/600x600/1b5e20/ffffff?text=Almacenamiento+Solar"
+               alt="Almacenamiento solar industrial" class="w-full h-48 object-cover rounded-xl border border-gray-200">
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre de contacto obligatorio -->
+    <section class="bg-brand-green text-white rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <h2 class="text-2xl font-black">Renovación, bancos o mantenimiento</h2>
+        <p class="text-white/90 text-sm mt-1">
+          Para más información o dimensionamiento de bancos, contáctenos por WhatsApp o correo electrónico.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20necesito%20asesor%C3%ADa%20en%20bater%C3%ADas%20industriales."
+           target="_blank" rel="noopener noreferrer"
+           class="bg-white text-brand-dark hover:bg-gray-100 font-bold px-5 py-3 rounded-lg transition">
+          WhatsApp: +591 75303016
+        </a>
+        <a href="mailto:rcampos@ingeplanet-bo.com"
+           class="bg-slate-900 hover:bg-black text-white font-bold px-5 py-3 rounded-lg transition">
+          rcampos@ingeplanet-bo.com
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de detalle con galería -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="max-w-4xl mx-auto my-8 bg-white rounded-2xl overflow-hidden shadow-2xl border border-gray-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-gray-200">
+        <div>
+          <span id="modalTag" class="text-xs font-bold uppercase tracking-widest text-brand-green"></span>
+          <h3 id="modalTitle" class="text-xl font-black text-gray-900"></h3>
+        </div>
+        <button type="button" onclick="closeDetail()"
+                class="text-sm font-bold text-gray-600 hover:text-gray-900 px-3 py-1.5 rounded-lg border border-gray-300">
+          Cerrar
+        </button>
+      </div>
+
+      <div class="p-6 space-y-6">
+        <div id="modalGallery" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+        <p id="modalSummary" class="text-gray-700 text-sm sm:text-base leading-relaxed"></p>
+        <ul id="modalPoints" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-semibold text-gray-800"></ul>
+
+        <div class="pt-4 border-t border-gray-200 flex flex-wrap items-center justify-between gap-4">
+          <span class="text-sm text-gray-600">Consultas directas: WhatsApp o correo electrónico.</span>
+          <div class="flex flex-wrap gap-3">
+            <a id="modalWhatsapp" href="#" target="_blank" rel="noopener noreferrer"
+               class="bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-5 py-2.5 rounded-lg transition">
+              Abrir WhatsApp
+            </a>
+            <a id="modalEmail" href="#"
+               class="bg-slate-900 hover:bg-black text-white text-sm font-bold px-5 py-2.5 rounded-lg transition">
+              Enviar correo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer con cápsula blanca para el logo -->
+  <footer class="bg-slate-900 text-gray-300 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <a href="index.html" class="inline-flex items-center bg-white px-3.5 py-2 rounded-xl shadow-sm mb-3">
+          <img src="img/logo-ingeplanet-web.png" alt="INGEPLANET" class="h-7 w-auto object-contain">
+        </a>
+        <p class="text-sm text-gray-400">Santa Cruz de la Sierra, Bolivia · rcampos@ingeplanet-bo.com</p>
+      </div>
+      <div class="flex flex-wrap gap-3 text-sm font-bold">
+        <a href="https://wa.me/59175303016" target="_blank" rel="noopener noreferrer" class="text-brand-lime hover:underline">+591 75303016</a>
+        <span class="text-gray-600">|</span>
+        <a href="https://www.facebook.com/people/Ingeplanet/100065193480431/" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const details = {
+      eternity: {
+        tag: 'Venta y soporte · Tracción',
+        title: 'Baterías de tracción ETERNITY',
+        summary: 'Diseñadas para montacargas, apiladores, transpaletas eléctricas y equipos logísticos de exigencia continua.',
+        photos: [
+          'https://placehold.co/700x500/1b5e20/ffffff?text=ETERNITY+Banco+Traccion',
+          'https://placehold.co/700x500/1f2937/ffffff?text=Montacargas+y+Apiladores',
+          'https://placehold.co/700x500/374151/ffffff?text=Carga+y+Operacion'
+        ],
+        points: [
+          'Venta de baterías de tracción ETERNITY',
+          'Mantenimiento especializado multimarca',
+          'Optimización del rendimiento y vida útil',
+          'Mayor continuidad operativa'
+        ],
+        waText: 'Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20bater%C3%ADas%20de%20tracci%C3%B3n%20ETERNITY.'
+      },
+      tecnologias: {
+        tag: 'Flotas · Litio y Plomo-Ácido',
+        title: 'Bancos de Litio y Plomo-Ácido',
+        summary: 'Opciones adaptadas al turno de trabajo: carga rápida de oportunidad en litio o robustez comprobada en plomo-ácido.',
+        photos: [
+          'https://placehold.co/700x500/2e7d32/ffffff?text=Litio+Carga+Rapida',
+          'https://placehold.co/700x500/111827/ffffff?text=Plomo-Acido+Industrial',
+          'https://placehold.co/700x500/374151/ffffff?text=Control+de+Carga'
+        ],
+        points: [
+          'Tecnología de litio de carga rápida (oportunidad)',
+          'Plomo-ácido para trabajo pesado tradicional',
+          'Instalación, diagnóstico y mantenimiento certificado',
+          'Reducción de costos en horas pico'
+        ],
+        waText: 'Hola%20INGEPLANET,%20deseo%20comparar%20bater%C3%ADas%20de%20litio%20y%20plomo-%C3%A1cido.'
+      },
+      regeneracion: {
+        tag: 'Servicio técnico · Recuperación',
+        title: 'Desulfuración y regeneración de baterías',
+        summary: 'Proceso especializado para recuperar capacidad, mitigar sulfatación y extender la vida útil de bancos industriales.',
+        photos: [
+          'https://placehold.co/700x500/1b5e20/ffffff?text=Equipo+Desulfuracion',
+          'https://placehold.co/700x500/2e7d32/ffffff?text=Curva+de+Capacidad',
+          'https://placehold.co/700x500/1f2937/ffffff?text=Revision+Preventiva'
+        ],
+        points: [
+          'Recuperación de capacidad útil',
+          'Mantenimiento preventivo y correctivo',
+          'Aplicable a montacargas, respaldo e industria',
+          'Atención técnica especializada'
+        ],
+        waText: 'Hola%20INGEPLANET,%20requiero%20servicio%20de%20desulfuraci%C3%B3n%20y%20regeneraci%C3%B3n.'
+      },
+      estacionarias: {
+        tag: 'A pedido · Energía continua',
+        title: 'Baterías estacionarias',
+        summary: 'Suministro bajo requerimiento para respaldo crítico, sistemas solares, UPS, telecomunicaciones e industria.',
+        photos: [
+          'https://placehold.co/700x500/374151/ffffff?text=Estacionarias+UPS',
+          'https://placehold.co/700x500/1b5e20/ffffff?text=Respaldo+Solar',
+          'https://placehold.co/700x500/111827/ffffff?text=Telecomunicaciones'
+        ],
+        points: [
+          'Energía de respaldo confiable',
+          'Alta durabilidad y eficiencia',
+          'Compatibles con sistemas solares y UPS',
+          'Disponibles a pedido según requerimiento'
+        ],
+        waText: 'Hola%20INGEPLANET,%20solicito%20cotizaci%C3%B3n%20de%20bater%C3%ADas%20estacionarias%20a%20pedido.'
+      }
+    };
+
+    function openDetail(key) {
+      const item = details[key];
+      if (!item) return;
+      document.getElementById('modalTag').textContent = item.tag;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalSummary').textContent = item.summary;
+
+      const gallery = document.getElementById('modalGallery');
+      gallery.innerHTML = item.photos.map((src, idx) =>
+        `<img src="${src}" alt="${item.title} ${idx + 1}" class="w-full h-44 object-cover rounded-xl border border-gray-200">`
+      ).join('');
+
+      const points = document.getElementById('modalPoints');
+      points.innerHTML = item.points.map(pt =>
+        `<li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">${pt}</li>`
+      ).join('');
+
+      document.getElementById('modalWhatsapp').href = `https://wa.me/59175303016?text=${item.waText}`;
+      document.getElementById('modalEmail').href = `mailto:rcampos@ingeplanet-bo.com?subject=${encodeURIComponent(item.title + ' - INGEPLANET')}`;
+
+      document.getElementById('detailModal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeDetail() {
+      document.getElementById('detailModal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    document.getElementById('detailModal').addEventListener('click', (e) => {
+      if (e.target.id === 'detailModal') closeDetail();
+    });
+  </script>
+</body>
+</html>
