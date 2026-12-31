@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Apiladores y Transpaletas CLARK | INGEPLANET</title>
+  <title>INGEPLANET | Energía y potencia que mueven tu industria</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -22,379 +22,581 @@
       }
     }
   </script>
-  <link rel="icon" type="image/png" href="img/favicon.ico">
 </head>
-<body class="bg-gray-100 text-gray-800 font-sans antialiased">
+<body id="top" class="bg-white text-gray-800 font-sans antialiased">
 
-  <!-- Navbar sólida para igualar el fondo del PNG -->
-  <header class="sticky top-0 z-40 bg-white border-b border-gray-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-5 min-w-0">
-        <a href="index.html" class="flex items-center shrink-0">
-          <img
-            src="img/logo-ingeplanet-web.png"
-            alt="INGEPLANET"
-            class="h-9 sm:h-10 w-auto object-contain"
-          >
-        </a>
-      </div>
+  <!-- Navbar sólida con mega-barra horizontal debajo -->
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+    <div class="w-full px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center shrink-0 group" aria-label="Volver al inicio de INGEPLANET">
+        <img
+          src="img/logo-ingeplanet-web.png"
+          alt="INGEPLANET"
+          class="h-9 sm:h-10 w-auto object-contain transition group-hover:opacity-90"
+        >
+      </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-700">
-        <a href="#catalogo" class="hover:text-brand-green transition">Modelos CLARK</a>
-        <a href="#especificaciones" class="hover:text-brand-green transition">Capacidades</a>
-        <a href="#contacto-linea" class="hover:text-brand-green transition">Cotización</a>
+      <nav class="hidden md:flex items-center gap-7 text-base font-semibold text-gray-700" aria-label="Navegación principal">
+        <a href="#top" class="hover:text-brand-green transition py-2">Inicio</a>
+
+        <button type="button" data-mega="mega-maquinaria"
+                class="mega-trigger flex items-center gap-1 hover:text-brand-green transition py-2"
+                aria-expanded="false">
+          <span>Maquinaria</span>
+          <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+
+        <button type="button" data-mega="mega-energia"
+                class="mega-trigger flex items-center gap-1 hover:text-brand-green transition py-2"
+                aria-expanded="false">
+          <span>Energía</span>
+          <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+
+        <button type="button" data-mega="mega-mantenimiento"
+                class="mega-trigger flex items-center gap-1 hover:text-brand-green transition py-2"
+                aria-expanded="false">
+          <span>Mantenimiento</span>
+          <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
       </nav>
 
-      <div class="flex items-center gap-2.5 shrink-0">
-        <a href="mailto:rcampos@ingeplanet-bo.com?subject=Cotizaci%C3%B3n%20Apiladores%20y%20Transpaletas%20CLARK%20-%20INGEPLANET"
-           class="hidden sm:inline-flex border border-gray-300 hover:border-brand-green text-gray-800 text-sm font-bold px-4 py-2.5 rounded-lg transition">
-          Correo
-        </a>
-        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20apiladores%20y%20transpaletas%20el%C3%A9ctricas%20CLARK."
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20sus%20equipos%20y%20servicios."
            target="_blank" rel="noopener noreferrer"
-           class="bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-4 py-2.5 rounded-lg transition shadow-sm">
-          WhatsApp
+           class="hidden md:flex bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-4 py-2.5 rounded-lg transition shadow-sm items-center gap-2">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          Contáctanos por WhatsApp
         </a>
+
+        <button type="button" id="mobileMenuBtn"
+                class="md:hidden p-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-green-100"
+                aria-label="Abrir menú" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
       </div>
     </div>
-  </header>
 
-  <!-- Portada puntual de la línea -->
-  <section class="relative bg-slate-900 text-white overflow-hidden">
-    <img
-      src="https://scontent.fsrz1-2.fna.fbcdn.net/v/t39.30808-6/935180088_1533806218802480_7906866889792487330_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1320&ctp=s1080x1320&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-72z5JQSCGgQ7kNvwG5knDu&_nc_oc=Adp0nnlCUz30rFi36AObUUZq9XkYohrEOHyXysVc6NBOygn9mGwnQh9iFvYRc5VOQ4PIwkwEQtJ1nbLRw8xCeupG&_nc_zt=23&_nc_ht=scontent.fsrz1-2.fna&_nc_gid=UpgkMyDtPxat075PS61Vpw&_nc_ss=7b389&oh=00_AQUVhd_0KcTgB7nrxBXvs2yisVl-9Oy5U3TiIRQtfS2IDQ&oe=6B348DEA"
-      alt="Apiladores y transpaletas eléctricas CLARK"
-      class="w-full h-[420px] md:h-[480px] object-cover opacity-55"
-    >
-    <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/65 to-transparent flex items-center">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div class="max-w-2xl">
-          <p class="text-xs font-bold uppercase tracking-widest text-brand-lime mb-3">
-            División Intralogística · Venta Exclusivamente Bajo Pedido
-          </p>
-          <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight mb-4">
-            Apiladores y transpaletas eléctricas CLARK
-          </h1>
-          <p class="text-gray-200 text-base sm:text-lg leading-relaxed mb-6">
-            Equipos diseñados para optimizar traslado, apilado y almacenamiento en espacios reducidos, centros de distribución e industria.
-          </p>
-          <div class="flex flex-wrap gap-3">
-            <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20deseo%20cotizar%20apiladores%20o%20transpaletas%20CLARK%20a%20pedido."
+    <!-- Barra horizontal desplegable (ancho completo, baja altura, gris claro, letras blancas) -->
+    <div id="megaBar" class="hidden md:block fixed top-20 inset-x-0 z-40 bg-slate-800 backdrop-blur-sm border-b border-gray-500/40 shadow-md transition-all duration-150 opacity-0 pointer-events-none">
+            <div style="max-width: 1350px;" class="w-full mx-auto px-4 sm:px-6 lg:px-10 min-h-[52px] py-3 flex items-center justify-center">
+            <div id="mega-maquinaria" class="mega-panel hidden items-center gap-12 text-base font-semibold text-white">
+                <a href="maquinaria.html#electricos" class="hover:text-brand-green transition">Montacargas eléctricos</a>
+                <a href="maquinaria.html#combustion" class="hover:text-brand-green transition">Montacargas a combustion</a>
+                <a href="maquinaria.html#apiladores" class="hover:text-brand-green transition">Apiladores eléctricos</a>
+                <a href="maquinaria.html#apiladores" class="hover:text-brand-green transition">Transpaletas</a>
+            </div>
+
+            <div id="mega-energia" class="mega-panel hidden items-center gap-12 text-base font-semibold text-white">
+                <a href="baterias.html#plomo" class="hover:text-brand-green transition">Baterías de tracción de plomo</a>
+                <a href="baterias.html#litio" class="hover:text-brand-green transition">Baterías de tracción de litio</a>
+                <a href="baterias.html#estacionarias" class="hover:text-brand-green transition">Baterías estacionarias</a>
+            </div>
+
+            <div id="mega-mantenimiento" class="mega-panel hidden w-full max-w-4xl grid-cols-2 gap-12 text-white">
+                <div>
+                <p class="text-lg font-black uppercase tracking-widest text-green-600 mb-4">
+                    Montacargas
+                </p>
+                <ul class="space-y-1 text-base font-semibold">
+                    <li><a href="maquinaria.html#electricos" class="hover:text-brand-green transition">Mantenimiento de montacargas eléctricos</a></li>
+                    <li><a href="maquinaria.html#combustion" class="hover:text-brand-green transition">Mantenimiento de montacargas a combustión</a></li>
+                    <li><a href="maquinaria.html#apiladores" class="hover:text-brand-green transition">Mantenimiento preventivo y correctivo de montacargas</a></li>
+                </ul>
+                </div>
+
+                <div>
+                <p class="text-lg font-black uppercase tracking-widest text-green-600 mb-4">
+                    Baterías
+                </p>
+                <ul class="space-y-1 text-base font-semibold">
+                    <li><a href="baterias.html#mant-plomo" class="hover:text-brand-green transition">Mantenimiento de baterías de tracción de plomo</a></li>
+                    <li><a href="baterias.html#mant-litio" class="hover:text-brand-green transition">Mantenimiento de baterías de tracción de litio</a></li>
+                    <li><a href="baterias.html#regeneracion" class="hover:text-brand-green transition">Desulfatación de baterías de tracción</a></li>
+                </ul>
+                </div>
+            </div>
+            </div>
+        </div>
+
+    <!-- Menú móvil con acordeones y WhatsApp al final -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-200 px-4 py-4 space-y-2 text-sm font-semibold text-gray-800">
+          <a href="index.html#top" class="block py-2 px-3 rounded-lg hover:bg-gray-50 hover:text-brand-green">Inicio</a>
+
+          <div>
+            <button type="button" data-acc="acc-maq" aria-expanded="false"
+                    class="w-full flex items-center justify-between py-2 px-3 rounded-lg hover:bg-gray-50">
+              <span>Maquinaria</span>
+              <svg class="w-4 h-4 text-gray-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div id="acc-maq" class="hidden pl-6 space-y-1 text-gray-600">
+              <a href="maquinaria.html#electricos" class="block py-1.5 hover:text-brand-green">Montacargas eléctricos</a>
+              <a href="maquinaria.html#combustion" class="block py-1.5 hover:text-brand-green">Montacargas a combustión</a>
+              <a href="maquinaria.html#apiladores" class="block py-1.5 hover:text-brand-green">Apiladores eléctricos</a>
+              <a href="maquinaria.html#apiladores" class="block py-1.5 hover:text-brand-green">Transpaletas</a>
+            </div>
+          </div>
+
+          <div>
+            <button type="button" data-acc="acc-energia" aria-expanded="false"
+                    class="w-full flex items-center justify-between py-2 px-3 rounded-lg hover:bg-gray-50">
+              <span>Energía</span>
+              <svg class="w-4 h-4 text-gray-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div id="acc-energia" class="hidden pl-6 space-y-1 text-gray-600">
+              <a href="baterias.html#plomo" class="block py-1.5 hover:text-brand-green">Baterías de tracción de plomo</a>
+              <a href="baterias.html#litio" class="block py-1.5 hover:text-brand-green">Baterías de tracción de litio</a>
+              <a href="baterias.html#estacionarias" class="block py-1.5 hover:text-brand-green">Baterías estacionarias</a>
+            </div>
+          </div>
+
+          <div>
+            <button type="button" data-acc="acc-mant" aria-expanded="false"
+                    class="w-full flex items-center justify-between py-2 px-3 rounded-lg hover:bg-gray-50">
+              <span>Mantenimiento</span>
+              <svg class="w-4 h-4 text-gray-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div id="acc-mant" class="hidden pl-4 space-y-1 text-gray-600">
+              <div>
+                <p class="px-2 pt-1 text-sm font-bold uppercase tracking-wider text-green-600 mb-2">Montacargas</p>
+                <a href="maquinaria.html#electricos" class="block py-1.5 px-2 hover:text-brand-green">Mantenimiento de montacargas eléctricos</a>
+                <a href="maquinaria.html#combustion" class="block py-1.5 px-2 hover:text-brand-green">Mantenimiento de montacargas a combustión</a>
+                <a href="maquinaria.html#apiladores" class="block py-1.5 px-2 hover:text-brand-green">Mantenimiento preventivo y correctivo de montacargas</a>
+              </div>
+              <div class="border-t border-gray-100 pt-4">
+                <p class="px-2 text-sm font-bold uppercase tracking-wider text-green-600 mb-2">Baterías</p>
+                <a href="baterias.html#mant-plomo" class="block py-1.5 px-2 hover:text-brand-green">Mantenimiento de baterías de tracción de plomo</a>
+                <a href="baterias.html#mant-litio" class="block py-1.5 px-2 hover:text-brand-green">Mantenimiento de baterías de tracción de litio</a>
+                <a href="baterias.html#regeneracion" class="block py-1.5 px-2 hover:text-brand-green">Desulfatación de baterías de tracción</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 border-t border-gray-100">
+            <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20sus%20equipos%20y%20servicios."
                target="_blank" rel="noopener noreferrer"
-               class="bg-brand-green hover:bg-brand-dark text-white font-bold px-6 py-3 rounded-lg transition">
-              Cotizar por WhatsApp
-            </a>
-            <a href="mailto:rcampos@ingeplanet-bo.com?subject=Venta%20a%20pedido%20CLARK%20Apiladores%20y%20Transpaletas"
-               class="bg-white/15 hover:bg-white/25 border border-white/35 text-white font-bold px-6 py-3 rounded-lg transition">
-              Consultar por correo
+               class="w-full bg-brand-green hover:bg-brand-dark text-white font-bold px-4 py-3 rounded-lg transition flex items-center justify-center gap-2">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              Contactar por WhatsApp
             </a>
           </div>
         </div>
+  </header>
+<!-- CONTENIDO DE LA PAGINA -->
+<main class="pt-28">
+<section style="max-width: 1350px;" class="w-full mx-auto px-4 sm:px-6 lg:px-8 py-14">
+  <!-- Pestañas -->
+  <div role="tablist" aria-label="Fichas técnicas de maquinaria"
+       class="flex flex-wrap gap-8 border-b border-slate-200 mb-10">
+    <button type="button" role="tab" aria-selected="true" data-tab="electricos"
+            class="tab-btn relative pb-3.5 text-sm sm:text-base font-bold text-brand-green border-b-2 border-brand-green -mb-px transition">
+      Montacargas eléctricos
+    </button>
+    <button type="button" role="tab" aria-selected="false" data-tab="combustion"
+            class="tab-btn relative pb-3.5 text-sm sm:text-base font-semibold text-slate-500 hover:text-slate-900 border-b-2 border-transparent -mb-px transition">
+      Montacargas a combustión
+    </button>
+    <button type="button" role="tab" aria-selected="false" data-tab="apiladores"
+            class="tab-btn relative pb-3.5 text-sm sm:text-base font-semibold text-slate-500 hover:text-slate-900 border-b-2 border-transparent -mb-px transition">
+      Apiladores eléctricos
+    </button>
+  </div>
+
+  <!-- Panel 1 -->
+  <div id="tab-electricos" data-tab-panel class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+    <img src="https://clarkmhcr.com/wp-content/uploads/2023/12/S20_Application.jpg"
+         alt="Montacargas eléctricos CLARK" class="w-full h-80 object-cover rounded-xl">
+    <div>
+      <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Montacargas eléctricos</h2>
+      <p class="text-gray-600 mt-3 text-sm sm:text-base">
+        Operación silenciosa y cero emisiones para almacenes cerrados, alimentos y logística de alta rotación.
+      </p>
+      <dl class="grid grid-cols-2 gap-4 mt-6 text-sm">
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <dt class="text-gray-500">Capacidad típica</dt>
+          <dd class="font-bold text-slate-900">1.5 – 3.5 Ton</dd>
+        </div>
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <dt class="text-gray-500">Energía</dt>
+          <dd class="font-bold text-slate-900">Plomo-ácido / Litio</dd>
+        </div>
+      </dl>
+      <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20quiero%20cotizar%20montacargas%20el%C3%A9ctricos."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex mt-6 bg-brand-green hover:bg-brand-dark text-white font-bold px-5 py-3 rounded-lg transition">
+        Cotizar montacargas eléctricos
+      </a>
+    </div>
+      <div class="max-w-2xl my-10">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-brand-green">
+          Soporte técnico especializado
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 mt-2 tracking-tight">
+          Servicios de mantenimiento de montacargas eléctricos
+        </h2>
+        <h3 class="text-lg font-bold text-slate-900 mt-4">Mantenimiento correctivo</h3>
+        <p class="text-gray-600 text-sm sm:text-base mt-2">
+          Diagnóstico de controladores, baterias, motores de tracción y levante, contactores, frenos y revisión de cableado.
+        </p>
+        <h3 class="text-lg font-bold text-slate-900 mt-4">Mantenimiento preventivo</h3>
+        <p class="text-gray-600 text-sm sm:text-base mt-2">
+          Planes periódicos programados por horómetro y segun las especificaciones del fabricante.
+        </p>
+          <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20necesito%20mantenimiento%20de%20montacargas%20el%C3%A9ctricos."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center mt-5 text-lg font-bold text-brand-green hover:text-brand-dark transition">
+            Solicitar servicio
+          </a>
+      </div>
+  </div>
+
+  <!-- Panel 2 -->
+  <div id="tab-combustion" data-tab-panel class="hidden grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+    <img src="https://mymmsa.com/wp-content/uploads/2026/08/Guia-Completa-de-Montacargas-CLARK-en-Mexico-Inversion-y-Rendimiento-Industrial-Hero-Image.jpg"
+         alt="Montacargas a combustión CLARK" class="w-full h-80 object-cover rounded-xl">
+    <div>
+      <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Montacargas a combustión</h2>
+      <p class="text-gray-600 mt-3 text-sm sm:text-base">
+        Torque sostenido y recarga rápida para patios, materiales de construcción y turnos continuos en exterior.
+      </p>
+      <dl class="grid grid-cols-2 gap-4 mt-6 text-sm">
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <dt class="text-gray-500">Capacidad típica</dt>
+          <dd class="font-bold text-slate-900">2.0 – 5.0+ Ton</dd>
+        </div>
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <dt class="text-gray-500">Combustible</dt>
+          <dd class="font-bold text-slate-900">GLP / Diésel</dd>
+        </div>
+      </dl>
+      <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20quiero%20cotizar%20montacargas%20a%20combusti%C3%B3n."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex mt-6 bg-brand-green hover:bg-brand-dark text-white font-bold px-5 py-3 rounded-lg transition">
+        Cotizar montacargas a combustión
+      </a>
+    </div>
+    <div class="max-w-2xl my-10">
+      <span class="text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-brand-green">
+        Soporte técnico especializado
+      </span>
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 mt-2 tracking-tight">
+        Servicios de mantenimiento de montacargas a combustión
+      </h2>
+      <h3 class="text-lg font-bold text-slate-900 mt-4">Mantenimiento correctivo</h3>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Servicio a motores GLP y diésel, sistema de inyección, transmisión, hidráulica, filtros y afinación general.
+      </p>
+      <h3 class="text-lg font-bold text-slate-900 mt-4">Mantenimiento preventivo</h3>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Planes periódicos programados por horómetro y segun las especificaciones del fabricante.
+      </p>
+        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20necesito%20mantenimiento%20de%20montacargas%20el%C3%A9ctricos."
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center mt-5 text-lg font-bold text-brand-green hover:text-brand-dark transition">
+          Solicitar servicio
+        </a>
+    </div>
+  </div>
+
+  <!-- Panel 3 -->
+  <div id="tab-apiladores" data-tab-panel class="hidden grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+    <img src="https://clarkmhcr.com/wp-content/uploads/2024/10/npx15oficial.jpg"
+         alt="Apiladores eléctricos CLARK" class="w-full h-80 object-cover rounded-xl">
+    <div>
+      <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">Apiladores eléctricos</h2>
+      <p class="text-gray-600 mt-3 text-sm sm:text-base">
+        Precisión en estanterías y maniobrabilidad compacta para centros de distribución en Santa Cruz.
+      </p>
+      <dl class="grid grid-cols-2 gap-4 mt-6 text-sm">
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <dt class="text-gray-500">Capacidad típica</dt>
+          <dd class="font-bold text-slate-900">1.0 – 2.0 Ton</dd>
+        </div>
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <dt class="text-gray-500">Aplicación</dt>
+          <dd class="font-bold text-slate-900">Picking y estiba</dd>
+        </div>
+      </dl>
+      <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20quiero%20cotizar%20apiladores%20el%C3%A9ctricos."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex mt-6 bg-brand-green hover:bg-brand-dark text-white font-bold px-5 py-3 rounded-lg transition">
+        Cotizar apiladores eléctricos
+      </a>
+    </div>
+    <div class="max-w-2xl my-10">
+      <span class="text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-brand-green">
+        Soporte técnico especializado
+      </span>
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 mt-2 tracking-tight">
+        Servicios de mantenimiento de Apiladores eléctricos
+      </h2>
+      <h3 class="text-lg font-bold text-slate-900 mt-4">Mantenimiento correctivo</h3>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Diagnóstico de controladores, baterias, motores de tracción y levante, contactores, frenos y revisión de cableado.
+      </p>
+      <h3 class="text-lg font-bold text-slate-900 mt-4">Mantenimiento preventivo</h3>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Planes periódicos programados por horómetro y segun las especificaciones del fabricante.
+      </p>
+        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20necesito%20mantenimiento%20de%20montacargas%20el%C3%A9ctricos."
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center mt-5 text-lg font-bold text-brand-green hover:text-brand-dark transition">
+          Solicitar servicio
+        </a>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<script>
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabPanels = document.querySelectorAll('[data-tab-panel]');
+
+  function activateTab(key, updateHash = true) {
+    const targetId = `tab-${key}`;
+    const exists = document.getElementById(targetId);
+    if (!exists) return;
+
+    tabBtns.forEach(btn => {
+      const active = btn.dataset.tab === key;
+      btn.setAttribute('aria-selected', String(active));
+      btn.classList.toggle('text-brand-green', active);
+      btn.classList.toggle('border-brand-green', active);
+      btn.classList.toggle('font-bold', active);
+      btn.classList.toggle('text-slate-500', !active);
+      btn.classList.toggle('border-transparent', !active);
+      btn.classList.toggle('font-semibold', !active);
+    });
+
+    tabPanels.forEach(panel => {
+      const active = panel.id === targetId;
+      panel.classList.toggle('hidden', !active);
+      panel.classList.toggle('grid', active);
+    });
+
+    if (updateHash) history.replaceState(null, '', `#${key}`);
+  }
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+  });
+
+  // Permite que enlaces del mega-menú tipo maquinaria.html#combustion abran directo su pestaña
+  const initialKey = location.hash.replace('#', '');
+  if (initialKey) activateTab(initialKey, false);
+</script>
+
+<!--FIN DEL CONTENIDO DE LA PAGINA-->
+  <section class="bg-gradient-to-r from-brand-dark to-brand-green text-white py-14 mt-12 border-t border-white/10">
+    <div style="max-width: 1350px;"
+         class="w-full mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl md:text-5xl font-black tracking-tight">¿Listo para cotizar?</h3>
+        <p class="text-white/90 text-sm sm:text-base mt-2">Atención directa por WhatsApp o correo electrónico.</p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20necesito%20m%C3%A1s%20informaci%C3%B3n."
+           target="_blank" rel="noopener noreferrer"
+           class="bg-white text-brand-dark hover:bg-gray-100 font-bold px-6 py-3.5 rounded-md transition shadow-md">
+          WhatsApp: +591 75303016
+        </a>
+
+        <a href="mailto:rcampos@ingeplanet-bo.com"
+           class="border border-white/90 text-white hover:bg-white/10 font-semibold px-6 py-3.5 rounded-md transition">
+          rcampos@ingeplanet-bo.com
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Galería principal (clic para detalle visual) -->
-  <main id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
-
-    <div>
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Línea Built to Last</span>
-          <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mt-1">Modelos y configuraciones</h2>
-        </div>
-        <p class="text-sm text-gray-600">Seleccione una fotografía para ver galería y ficha puntual.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-        <!-- 1. Apiladores CLARK -->
-        <button type="button" onclick="openDetail('apiladores')"
-                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
-          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
-            <img src="https://placehold.co/800x600/1b5e20/ffffff?text=Apiladores+Electricos+CLARK"
-                 alt="Apiladores eléctricos CLARK"
-                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Hasta 2.000 kg</span>
-              <h3 class="text-lg font-black text-gray-900 mt-1">Apiladores Eléctricos</h3>
-              <p class="text-sm text-gray-600 mt-1">Elevación hasta 5.800 mm y tecnología de litio.</p>
-            </div>
-            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
-          </div>
-        </button>
-
-        <!-- 2. CLARK WPio20 -->
-        <button type="button" onclick="openDetail('wpio20')"
-                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
-          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
-            <img src="https://placehold.co/800x600/1f2937/ffffff?text=CLARK+WPio20+Litio"
-                 alt="Transpaleta eléctrica CLARK WPio20"
-                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Transpaleta</span>
-              <h3 class="text-lg font-black text-gray-900 mt-1">CLARK WPio20</h3>
-              <p class="text-sm text-gray-600 mt-1">Hombre caminando, litio, hasta 2.000 kg.</p>
-            </div>
-            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
-          </div>
-        </button>
-
-        <!-- 3. CLARK PSX16 -->
-        <button type="button" onclick="openDetail('psx16')"
-                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
-          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
-            <img src="https://placehold.co/800x600/2e7d32/ffffff?text=CLARK+PSX16+5.8m"
-                 alt="Apilador eléctrico CLARK PSX16"
-                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Alta elevación</span>
-              <h3 class="text-lg font-black text-gray-900 mt-1">CLARK PSX16</h3>
-              <p class="text-sm text-gray-600 mt-1">Hasta 1.600 kg y elevación de 5,8 m.</p>
-            </div>
-            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
-          </div>
-        </button>
-
-        <!-- 4. CLARK SRX14-16 -->
-        <button type="button" onclick="openDetail('srx1416')"
-                class="group flex flex-col h-full text-left bg-white rounded-2xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition">
-          <div class="w-full aspect-[4/3] shrink-0 overflow-hidden bg-gray-200">
-            <img src="https://placehold.co/800x600/374151/ffffff?text=CLARK+SRX14-16+AC"
-                 alt="Equipo CLARK SRX14-16"
-                 class="block w-full h-full object-cover object-center group-hover:scale-105 transition duration-500">
-          </div>
-          <div class="p-5 flex-1 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Tecnología AC</span>
-              <h3 class="text-lg font-black text-gray-900 mt-1">CLARK SRX14-16</h3>
-              <p class="text-sm text-gray-600 mt-1">Alta precisión, frenos inteligentes y ergonomía.</p>
-            </div>
-            <span class="inline-block mt-4 text-sm font-bold text-brand-green">Ver detalle →</span>
-          </div>
-        </button>
-      </div>
-    </div>
-
-    <!-- Sección de capacidades y continuidad eléctrica -->
-    <section id="especificaciones" class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-      <div class="lg:col-span-6 grid grid-cols-2 gap-1 bg-gray-200">
-        <img src="https://placehold.co/700x550/1f2937/ffffff?text=Pasillos+Estrechos+y+Estanterias"
-             alt="Operación en pasillos estrechos" class="w-full h-64 lg:h-full object-cover">
-        <img src="https://placehold.co/700x550/1b5e20/ffffff?text=Independencia+Energetica"
-             alt="Independencia energética eléctrica" class="w-full h-64 lg:h-full object-cover">
-      </div>
-      <div class="lg:col-span-6 p-8 sm:p-10 flex flex-col justify-center">
-        <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Continuidad Operativa</span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gray-900 mt-2 mb-3">
-          Independencia energética para su almacén
-        </h2>
-        <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-5">
-          Evite detenciones por escasez de combustible o cambios prolongados de batería. Equipos eléctricos para traslado, apilado y almacenamiento.
-        </p>
-        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-semibold text-gray-800 mb-7">
-          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Elevadores hasta 1,6 t · Apiladores hasta 2.000 kg</li>
-          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Transpaletas hasta 3 t</li>
-          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Baterías de litio o plomo</li>
-          <li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">Venta exclusivamente bajo pedido</li>
-        </ul>
-        <div class="flex flex-wrap gap-3">
-          <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20asesor%C3%ADa%20para%20dimensionar%20apiladores%20o%20transpaletas%20CLARK."
-             target="_blank" rel="noopener noreferrer"
-             class="bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-5 py-3 rounded-lg transition">
-            Consultar por WhatsApp
-          </a>
-          <a href="mailto:rcampos@ingeplanet-bo.com?subject=Especificaciones%20CLARK%20-%20INGEPLANET"
-             class="border border-gray-300 hover:border-brand-green text-gray-900 text-sm font-bold px-5 py-3 rounded-lg transition">
-            Escribir a rcampos@ingeplanet-bo.com
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cierre de contacto obligatorio -->
-    <section id="contacto-linea" class="bg-brand-green text-white rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+  <!-- FOOTER CON MAPA Y REDES -->
+  <footer id="contacto" class="bg-slate-900 text-gray-300 py-16 border-t border-slate-800">
+    <div style="max-width: 1350px;" class="w-full mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
       <div>
-        <h2 class="text-2xl font-black">Cotizaciones y fichas técnicas</h2>
-        <p class="text-white/90 text-sm mt-1">
-          Para más información sobre disponibilidad a pedido o configuraciones, contáctenos por WhatsApp o correo electrónico.
-        </p>
-      </div>
-      <div class="flex flex-wrap gap-3">
-        <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20necesito%20m%C3%A1s%20informaci%C3%B3n%20sobre%20apiladores%20y%20transpaletas%20CLARK."
-           target="_blank" rel="noopener noreferrer"
-           class="bg-white text-brand-dark hover:bg-gray-100 font-bold px-5 py-3 rounded-lg transition">
-          WhatsApp: +591 75303016
-        </a>
-        <a href="mailto:rcampos@ingeplanet-bo.com"
-           class="bg-slate-900 hover:bg-black text-white font-bold px-5 py-3 rounded-lg transition">
-          rcampos@ingeplanet-bo.com
-        </a>
-      </div>
-    </section>
-  </main>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-6">
+          <a href="#top" aria-label="Volver al inicio de INGEPLANET"
+             class="inline-flex items-center justify-center bg-white px-5 py-3 rounded-md shadow-sm h-14 shrink-0 overflow-hidden group">
+            <img src="img/logo-ingeplanet-footer.png" alt="INGEPLANET"
+                 class="h-9 w-auto max-w-[220px] object-contain block transition group-hover:opacity-90">
+          </a>
 
-  <!-- Modal de detalle con galería -->
-  <div id="detailModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm p-4 overflow-y-auto">
-    <div class="max-w-4xl mx-auto my-8 bg-white rounded-2xl overflow-hidden shadow-2xl border border-gray-200">
-      <div class="flex items-center justify-between px-6 py-4 border-b border-gray-200">
-        <div>
-          <span id="modalTag" class="text-xs font-bold uppercase tracking-widest text-brand-green"></span>
-          <h3 id="modalTitle" class="text-xl font-black text-gray-900"></h3>
         </div>
-        <button type="button" onclick="closeDetail()"
-                class="text-sm font-bold text-gray-600 hover:text-gray-900 px-3 py-1.5 rounded-lg border border-gray-300">
-          Cerrar
-        </button>
+        <div class="mb-4">
+          <p class="text-base sm:text-lg font-semibold text-white leading-snug">Santa Cruz de la Sierra, Bolivia</p>
+          <p class="text-xs uppercase tracking-widest text-brand-lime mt-0.5">Operación y soporte industrial</p>
+        </div>
+        <div class="space-y-3 text-sm sm:text-base">
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/59175303016" target="_blank" rel="noopener noreferrer" class="hover:text-brand-lime transition">+591 75303016</a></p>
+          <p><strong>Correo:</strong> <a href="mailto:rcampos@ingeplanet-bo.com" class="hover:text-brand-lime transition">rcampos@ingeplanet-bo.com</a></p>
+          <p><strong>Facebook:</strong> <a href="https://www.facebook.com/people/Ingeplanet/100065193480431/" target="_blank" rel="noopener noreferrer" class="text-brand-lime hover:underline">Visitar página de Facebook →</a></p>
+        </div>
       </div>
 
-      <div class="p-6 space-y-6">
-        <div id="modalGallery" class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
-        <p id="modalSummary" class="text-gray-700 text-sm sm:text-base leading-relaxed"></p>
-        <ul id="modalPoints" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-semibold text-gray-800"></ul>
-
-        <div class="pt-4 border-t border-gray-200 flex flex-wrap items-center justify-between gap-4">
-          <span class="text-sm text-gray-600">Consultas directas: WhatsApp o correo electrónico.</span>
-          <div class="flex flex-wrap gap-3">
-            <a id="modalWhatsapp" href="#" target="_blank" rel="noopener noreferrer"
-               class="bg-brand-green hover:bg-brand-dark text-white text-sm font-bold px-5 py-2.5 rounded-lg transition">
-              Abrir WhatsApp
-            </a>
-            <a id="modalEmail" href="#"
-               class="bg-slate-900 hover:bg-black text-white text-sm font-bold px-5 py-2.5 rounded-lg transition">
-              Enviar correo
+      <!-- Móvil: botón directo a Google Maps -->
+          <div class="md:hidden rounded-2xl p-6 mb-8 text-center">
+            <p class="text-sm text-gray-300 mb-4">Consulta nuestra ubicación en Santa Cruz de la Sierra.</p>
+            <a href="https://www.google.com/maps?q=-17.76752520611769,-63.15282933433782&z=16"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center bg-brand-green hover:bg-brand-dark text-white font-bold px-5 py-3.5 rounded-xl transition shadow-md">
+              Abrir dirección en Google Maps
             </a>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
 
-  <!-- Footer con cápsula blanca para el logo -->
-  <footer class="bg-slate-900 text-gray-300 py-10 mt-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-      <div>
-        <a href="index.html" class="inline-flex items-center bg-white px-3.5 py-2 rounded-xl shadow-sm mb-3">
-          <img src="img/logo-ingeplanet-web.png" alt="INGEPLANET" class="h-7 w-auto object-contain">
-        </a>
-        <p class="text-sm text-gray-400">Santa Cruz de la Sierra, Bolivia · rcampos@ingeplanet-bo.com</p>
-      </div>
-      <div class="flex flex-wrap gap-3 text-sm font-bold">
-        <a href="https://wa.me/59175303016" target="_blank" rel="noopener noreferrer" class="text-brand-lime hover:underline">+591 75303016</a>
-        <span class="text-gray-600">|</span>
-        <a href="https://www.facebook.com/people/Ingeplanet/100065193480431/" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook</a>
-      </div>
+          <!-- Escritorio: mapa embebido -->
+          <div class="hidden md:block rounded-2xl overflow-hidden border border-white/20 h-72 shadow-2xl">
+            <iframe
+              src="https://www.google.com/maps?q=-17.76752520611769,-63.15282933433782&z=16&output=embed"
+              class="w-full h-full border-0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
     </div>
   </footer>
 
+  <!-- Botón Flotante WhatsApp -->
+  <a href="https://wa.me/59175303016?text=Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-6 right-6 z-50 bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3.5 rounded-full shadow-xl transition hover:scale-105 flex items-center gap-2">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span>Contáctanos</span>
+  </a>
+
   <script>
-    const details = {
-      apiladores: {
-        tag: 'Bajo pedido · Apiladores CLARK',
-        title: 'Apiladores Eléctricos CLARK',
-        summary: 'Soluciones de movimiento y apilado para espacios reducidos, con elevación hasta 5.800 mm y opciones de litio.',
-        photos: [
-          'https://placehold.co/700x500/1b5e20/ffffff?text=Apilador+CLARK+Estanteria',
-          'https://placehold.co/700x500/1f2937/ffffff?text=Elevacion+Inicial+y+Doble+Pale',
-          'https://placehold.co/700x500/374151/ffffff?text=Hidraulica+Proporcional'
-        ],
-        points: [
-          'Capacidad de carga de hasta 2.000 kg',
-          'Elevación eficiente hasta 5.800 mm',
-          'Tecnología de litio con cargas rápidas',
-          'Sistemas hidráulicos proporcionales y control en zonas estrechas'
-        ],
-        waText: 'Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20apiladores%20el%C3%A9ctricos%20CLARK.'
-      },
-      wpio20: {
-        tag: 'Transpaleta eléctrica · Bajo pedido',
-        title: 'CLARK WPio20',
-        summary: 'Transpaleta eléctrica hombre caminando con batería de iones de litio, compacta y de manejo intuitivo.',
-        photos: [
-          'https://placehold.co/700x500/1f2937/ffffff?text=CLARK+WPio20+Perfil',
-          'https://placehold.co/700x500/2e7d32/ffffff?text=Timon+Ergonomico+Pantalla',
-          'https://placehold.co/700x500/111827/ffffff?text=Bateria+Iones+de+Litio'
-        ],
-        points: [
-          'Batería de iones de litio',
-          'Capacidad de carga: hasta 2.000 kg',
-          'Timón ergonómico con pantalla inteligente',
-          'Diseño compacto para almacenes, centros logísticos y comercios'
-        ],
-        waText: 'Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20la%20transpaleta%20CLARK%20WPio20.'
-      },
-      psx16: {
-        tag: 'Apilador eléctrico · Bajo pedido',
-        title: 'CLARK PSX16',
-        summary: 'Operación eléctrica con batería de litio para mantener el almacén o planta activa sin depender de gasolina.',
-        photos: [
-          'https://placehold.co/700x500/2e7d32/ffffff?text=CLARK+PSX16+Operacion',
-          'https://placehold.co/700x500/1b5e20/ffffff?text=Altura+5.8m',
-          'https://placehold.co/700x500/374151/ffffff?text=Bateria+Litio+PSX16'
-        ],
-        points: [
-          'Operación eléctrica con batería de litio',
-          'Capacidad de carga: hasta 1.600 kg',
-          'Elevación de hasta 5,8 m',
-          'Precisión, maniobrabilidad e independencia energética'
-        ],
-        waText: 'Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20el%20CLARK%20PSX16.'
-      },
-      srx1416: {
-        tag: 'Alta exigencia · Bajo pedido',
-        title: 'CLARK SRX14-16',
-        summary: 'Estructura robusta y tecnología eléctrica de alto desempeño para aplicaciones logísticas exigentes.',
-        photos: [
-          'https://placehold.co/700x500/374151/ffffff?text=CLARK+SRX14-16+Vista',
-          'https://placehold.co/700x500/1f2937/ffffff?text=Visibilidad+Operador',
-          'https://placehold.co/700x500/1b5e20/ffffff?text=Motor+AC+Sin+Mantenimiento'
-        ],
-        points: [
-          'Elevación de alta precisión',
-          'Máxima visibilidad para el operador',
-          'Sistema de frenos inteligente',
-          'Tecnología AC libre de mantenimiento y ergonomía avanzada'
-        ],
-        waText: 'Hola%20INGEPLANET,%20solicito%20informaci%C3%B3n%20sobre%20el%20CLARK%20SRX14-16.'
-      }
-    };
+    // Mega-barra horizontal desplegable con tolerancia al hover y soporte de clic
+    const siteHeader = document.getElementById('siteHeader');
+    const megaBar = document.getElementById('megaBar');
+    const triggers = document.querySelectorAll('.mega-trigger');
+    const panels = document.querySelectorAll('.mega-panel');
+    let activeMegaId = null;
+    let closeTimer = null;
 
-    function openDetail(key) {
-      const item = details[key];
-      if (!item) return;
-      document.getElementById('modalTag').textContent = item.tag;
-      document.getElementById('modalTitle').textContent = item.title;
-      document.getElementById('modalSummary').textContent = item.summary;
-
-      const gallery = document.getElementById('modalGallery');
-      gallery.innerHTML = item.photos.map((src, idx) =>
-        `<img src="${src}" alt="${item.title} ${idx + 1}" class="w-full h-44 object-cover rounded-xl border border-gray-200">`
-      ).join('');
-
-      const points = document.getElementById('modalPoints');
-      points.innerHTML = item.points.map(pt =>
-        `<li class="bg-gray-50 border border-gray-200 rounded-lg px-3.5 py-2.5">${pt}</li>`
-      ).join('');
-
-      document.getElementById('modalWhatsapp').href = `https://wa.me/59175303016?text=${item.waText}`;
-      document.getElementById('modalEmail').href = `mailto:rcampos@ingeplanet-bo.com?subject=${encodeURIComponent(item.title + ' - INGEPLANET')}`;
-
-      document.getElementById('detailModal').classList.remove('hidden');
-      document.body.classList.add('overflow-hidden');
+    function openMega(id) {
+      clearTimeout(closeTimer);
+      activeMegaId = id;
+      panels.forEach(p => {
+        const match = p.id === id;
+        const isGrid = id === 'mega-mantenimiento';
+        p.classList.toggle('hidden', !match);
+        p.classList.toggle('grid', match && isGrid);
+        p.classList.toggle('flex', match && !isGrid);
+      });
+      triggers.forEach(t => {
+        const isCurrent = t.dataset.mega === id;
+        t.setAttribute('aria-expanded', String(isCurrent));
+        t.classList.toggle('text-brand-green', isCurrent);
+        t.querySelector('svg')?.classList.toggle('rotate-180', isCurrent);
+      });
+      megaBar.classList.remove('opacity-0', 'pointer-events-none');
+      megaBar.classList.add('opacity-100', 'pointer-events-auto');
     }
 
-    function closeDetail() {
-      document.getElementById('detailModal').classList.add('hidden');
-      document.body.classList.remove('overflow-hidden');
+    function closeMega() {
+      activeMegaId = null;
+      triggers.forEach(t => {
+        t.setAttribute('aria-expanded', 'false');
+        t.classList.remove('text-brand-green');
+        t.querySelector('svg')?.classList.remove('rotate-180');
+      });
+      megaBar.classList.remove('opacity-100', 'pointer-events-auto');
+      megaBar.classList.add('opacity-0', 'pointer-events-none');
     }
 
-    document.getElementById('detailModal').addEventListener('click', (e) => {
-      if (e.target.id === 'detailModal') closeDetail();
+    triggers.forEach(btn => {
+      btn.addEventListener('mouseenter', () => openMega(btn.dataset.mega));
+      btn.addEventListener('focus', () => openMega(btn.dataset.mega));
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.mega;
+        if (activeMegaId === id) closeMega();
+        else openMega(id);
+      });
+    });
+
+    siteHeader.addEventListener('mouseleave', () => {
+      closeTimer = setTimeout(closeMega, 140);
+    });
+    siteHeader.addEventListener('mouseenter', () => clearTimeout(closeTimer));
+    document.addEventListener('click', (e) => {
+      if (!siteHeader.contains(e.target)) closeMega();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMega();
+    });
+
+    // Carrusel de 6 imágenes
+    const track = document.getElementById('carouselTrack');
+    const totalSlides = track.children.length;
+    const dotsContainer = document.getElementById('carouselDots');
+    const section = document.getElementById('carouselSection');
+    let currentIndex = 0;
+    let timer;
+
+    for (let i = 0; i < totalSlides; i++) {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.ariaLabel = `Ir a imagen ${i + 1}`;
+      dot.className = 'w-2.5 h-2.5 rounded-full transition';
+      dot.addEventListener('click', () => goTo(i));
+      dotsContainer.appendChild(dot);
+    }
+
+    function updateCarousel() {
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+      Array.from(dotsContainer.children).forEach((dot, idx) => {
+        dot.className = `w-2.5 h-2.5 rounded-full transition ${idx === currentIndex ? 'bg-brand-lime scale-110' : 'bg-white/50 hover:bg-white/80'}`;
+      });
+    }
+
+    function goTo(index) {
+      currentIndex = (index + totalSlides) % totalSlides;
+      updateCarousel();
+      resetTimer();
+    }
+
+    function resetTimer() {
+      clearInterval(timer);
+      timer = setInterval(() => goTo(currentIndex + 1), 4500);
+    }
+
+    document.getElementById('prevSlide').addEventListener('click', () => goTo(currentIndex - 1));
+    document.getElementById('nextSlide').addEventListener('click', () => goTo(currentIndex + 1));
+    section.addEventListener('mouseenter', () => clearInterval(timer));
+    section.addEventListener('mouseleave', resetTimer);
+
+    updateCarousel();
+    resetTimer();
+
+    // Menú móvil y acordeones
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('[data-acc]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const panel = document.getElementById(btn.dataset.acc);
+        const isOpen = !panel.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', String(isOpen));
+        btn.querySelector('svg')?.classList.toggle('rotate-180', isOpen);
+      });
     });
   </script>
 </body>
